@@ -1,6 +1,8 @@
 # Issue tracker: GitHub
 
-Issues and specs for this repo live as GitHub issues in `evgeniy-bamboo/ai-for-developers-project-386`. The repo is public, so issues are too. Use the `gh` CLI for all operations. It is pinned in `mise.toml`: where mise is not on PATH through activation or shims, run it as `mise x -- gh`. Log in once with `gh auth login`.
+Issues and specs for this repo live as GitHub issues in `evgeniy-bamboo/ai-for-developers-project-387`. The repo is public, so issues are too.
+
+The project moved here from `evgeniy-bamboo/ai-for-developers-project-386`. Its issues #1–#22 (the original spec, Wayfinder map, decisions and build tickets) stay there, closed. A `#n` written before the move, such as a `Refs:` footer in older commits, means that repo's issue: read it with `gh issue view <n> -R evgeniy-bamboo/ai-for-developers-project-386`. Never file into it. The links are in `README.md` under **First project: spec and decisions**. Use the `gh` CLI for all operations. It is pinned in `mise.toml`: where mise is not on PATH through activation or shims, run it as `mise x -- gh`. Log in once with `gh auth login`.
 
 ## Conventions
 

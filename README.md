@@ -1,10 +1,33 @@
 # Call Calendar
 
-[![hexlet-check](https://github.com/evgeniy-bamboo/ai-for-developers-project-386/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/evgeniy-bamboo/ai-for-developers-project-386/actions)
+[![hexlet-check](https://github.com/evgeniy-bamboo/ai-for-developers-project-387/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/evgeniy-bamboo/ai-for-developers-project-387/actions)
 
 Simplified cal.com: guests book calls with a single admin. No registration or authentication; the admin page is open to anyone.
 
 [Hexlet](https://ru.hexlet.io/programs/ai-for-developers) study project. [Demo of expected behavior](https://files.hexlet.app/a/2ipc5m).
+
+This repo continues the first project, [`ai-for-developers-project-386`](https://github.com/evgeniy-bamboo/ai-for-developers-project-386): "Календарь звонков (продолжение)", integrate agent work into the GitHub project. The original spec and decisions stay in the first project's issues; see **First project: spec and decisions**.
+
+## First project: spec and decisions
+
+The app was specified and built in the first project. Its issues are closed and are read-only history. This README is the current specification; where it and an issue disagree, the README wins.
+
+- Original spec: [Spec: Call Calendar](https://github.com/evgeniy-bamboo/ai-for-developers-project-386/issues/12).
+- Decisions: [Wayfinder: Call Calendar build-ready backlog](https://github.com/evgeniy-bamboo/ai-for-developers-project-386/issues/1), whose **Decisions so far** links each resolved question:
+  - [What do Hexlet's project check and assignment steps require?](https://github.com/evgeniy-bamboo/ai-for-developers-project-386/issues/2)
+  - [How should the backend compute ADMIN_TZ wall-clock times in Node 24?](https://github.com/evgeniy-bamboo/ai-for-developers-project-386/issues/3)
+  - [What is the API contract?](https://github.com/evgeniy-bamboo/ai-for-developers-project-386/issues/4)
+  - [How should the booking flow look and behave?](https://github.com/evgeniy-bamboo/ai-for-developers-project-386/issues/5)
+  - [How should the admin page look and behave?](https://github.com/evgeniy-bamboo/ai-for-developers-project-386/issues/6)
+  - [Which use cases, repository interfaces and clock does the backend need?](https://github.com/evgeniy-bamboo/ai-for-developers-project-386/issues/7)
+  - [How should the build be sliced into ready-for-agent issues?](https://github.com/evgeniy-bamboo/ai-for-developers-project-386/issues/8)
+  - [Should the Admin create event types instead of toggling fixed Durations?](https://github.com/evgeniy-bamboo/ai-for-developers-project-386/issues/9)
+  - [How is the app packaged into one container and deployed?](https://github.com/evgeniy-bamboo/ai-for-developers-project-386/issues/10)
+  - [How do the browser e2e and API contract tests run in the check?](https://github.com/evgeniy-bamboo/ai-for-developers-project-386/issues/11)
+- Build tickets: the spec's sub-issues #13–#22, listed with it under the [`ready-for-agent`](https://github.com/evgeniy-bamboo/ai-for-developers-project-386/issues?q=is%3Aissue+label%3Aready-for-agent) label.
+- Decisions made later go in [`docs/adr/`](docs/adr/).
+
+`#n` references made before the move (commit `Refs:` footers, `CHANGELOG.md`, the issues above) point to the first project's issues, not to this repo's.
 
 **Live app: <https://call-calendar-hfel.onrender.com>** (Render free instance: the first request after idle takes up to a minute; see **Hosting**).
 

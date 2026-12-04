@@ -7,6 +7,7 @@ How the engineering skills should consume this repo's domain documentation when 
 - **`README.md`**: the project specification (business rules, API contract, code and testing rules). Always exists.
 - **`GLOSSARY.md`** at the repo root.
 - **`docs/adr/`**: read ADRs that touch the area you're about to work in.
+- **The first project's decisions**: the original spec and the resolved design questions live as closed issues in `evgeniy-bamboo/ai-for-developers-project-386`, linked from `README.md` under **First project: spec and decisions**. Read the one behind a rule when you need its reasoning; `README.md` wins where they disagree.
 
 If `GLOSSARY.md` or `docs/adr/` doesn't exist, **proceed silently**. Don't flag their absence; don't suggest creating them upfront. The `/domain-modeling` skill (reached via `/grill-with-docs` and `/improve-codebase-architecture`) creates them lazily when terms or decisions actually get resolved.
 
